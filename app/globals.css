@@ -948,3 +948,14 @@ p {
   border-top-color: var(--brand-700);
   background: linear-gradient(135deg, var(--brand-50), var(--gold-100));
 }
+
+/* Buttons shown but not yet linked (Get Involved page). */
+.btn-idle {
+  cursor: default;
+}
+.btn-idle:hover {
+  transform: none;
+}
+.btn-brand.btn-idle:hover {
+  background: var(--brand-700);
+}

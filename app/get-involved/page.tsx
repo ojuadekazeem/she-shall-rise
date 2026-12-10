@@ -57,6 +57,12 @@ const ways: Way[] = [
   },
 ];
 
+/**
+ * The buttons below are shown but do nothing for now.
+ * Set to true to switch them back on (email links, or the Nominate form link).
+ */
+const buttonsActive = false;
+
 export default function GetInvolved() {
   return (
     <>
@@ -72,7 +78,11 @@ export default function GetInvolved() {
             <div key={w.id} id={w.id} className="card way">
               <h2>{w.title}</h2>
               <p>{w.text}</p>
-              {w.href ? (
+              {!buttonsActive ? (
+                <span className="btn btn-brand btn-idle" aria-disabled="true">
+                  {w.action}
+                </span>
+              ) : w.href ? (
                 <a className="btn btn-brand" href={w.href} target="_blank" rel="noopener noreferrer">
                   {w.action}
                 </a>

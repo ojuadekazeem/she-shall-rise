@@ -30,28 +30,28 @@ const ways: Way[] = [
     title: "Give",
     text: "Your gift funds school fees, safe accommodation, counseling, mentorship, and family support. Every resource is stewarded with accountability and transparency.",
     action: "Ask about giving",
-    href: "https://forms.gle/4spHVP5mfVvT9nWG9",
+    href: "https://forms.gle/zzB8tzK9DkAWzQoi9",
   },
   {
     id: "partner",
     title: "Partner",
     text: "Schools, churches, community leaders, and service organizations help us find girls at risk before exploitation does. Let's work together.",
     action: "Become a partner",
-    href: "https://forms.gle/1X2YiKbeF9w2tcNP7",
+    href: "https://forms.gle/7SxNtRDaz778BHJV6",
   },
   {
     id: "mentor",
     title: "Mentor",
     text: "Qualified professionals and trained mentors remind each girl: you are valuable, you are capable, your story is not over.",
     action: "Offer your skills",
-    href: "https://forms.gle/7SxNtRDaz778BHJV6",
+    href: "https://forms.gle/1X2YiKbeF9w2tcNP7",
   },
   {
     id: "pray",
     title: "Pray",
     text: "Our work is rooted in faith. Stand with us in prayer for every girl, every family, and every person serving them.",
     action: "Join our prayer team",
-    href: "https://forms.gle/zzB8tzK9DkAWzQoi9",
+    href: "https://forms.gle/4spHVP5mfVvT9nWG9",
   },
 ];
 

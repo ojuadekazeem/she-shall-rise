@@ -13,9 +13,8 @@ type Way = {
   title: string;
   text: string;
   action: string;
-  subject: string;
-  /** Opens this link instead of an email when set. */
-  href?: string;
+  /** Form link. The button stays idle (does nothing) while this is empty. */
+  href: string;
 };
 
 const ways: Way[] = [
@@ -24,7 +23,6 @@ const ways: Way[] = [
     title: "Nominate a Girl",
     text: "Know a girl whose circumstances put her at risk of exploitation, early marriage, domestic servitude, trafficking, abuse, or losing her education? Tell us about her, and a member of our team will reach out to you.",
     action: "Nominate a girl",
-    subject: "Nominating a girl",
     href: site.nominateFormUrl,
   },
   {
@@ -32,36 +30,30 @@ const ways: Way[] = [
     title: "Give",
     text: "Your gift funds school fees, safe accommodation, counseling, mentorship, and family support. Every resource is stewarded with accountability and transparency.",
     action: "Ask about giving",
-    subject: "I'd like to give",
+    href: "https://forms.gle/4spHVP5mfVvT9nWG9",
   },
   {
     id: "partner",
     title: "Partner",
     text: "Schools, churches, community leaders, and service organizations help us find girls at risk before exploitation does. Let's work together.",
     action: "Become a partner",
-    subject: "Partnership enquiry",
+    href: "https://forms.gle/1X2YiKbeF9w2tcNP7",
   },
   {
     id: "mentor",
     title: "Mentor",
     text: "Qualified professionals and trained mentors remind each girl: you are valuable, you are capable, your story is not over.",
     action: "Offer your skills",
-    subject: "Volunteering as a mentor",
+    href: "https://forms.gle/7SxNtRDaz778BHJV6",
   },
   {
     id: "pray",
     title: "Pray",
     text: "Our work is rooted in faith. Stand with us in prayer for every girl, every family, and every person serving them.",
     action: "Join our prayer team",
-    subject: "Prayer partner",
+    href: "https://forms.gle/zzB8tzK9DkAWzQoi9",
   },
 ];
-
-/**
- * The buttons below are shown but do nothing for now.
- * Set to true to switch them back on (email links, or the Nominate form link).
- */
-const buttonsActive = false;
 
 export default function GetInvolved() {
   return (
@@ -78,21 +70,14 @@ export default function GetInvolved() {
             <div key={w.id} id={w.id} className="card way">
               <h2>{w.title}</h2>
               <p>{w.text}</p>
-              {!buttonsActive ? (
-                <span className="btn btn-brand btn-idle" aria-disabled="true">
-                  {w.action}
-                </span>
-              ) : w.href ? (
+              {w.href ? (
                 <a className="btn btn-brand" href={w.href} target="_blank" rel="noopener noreferrer">
                   {w.action}
                 </a>
               ) : (
-                <a
-                  className="btn btn-brand"
-                  href={`mailto:${site.email}?subject=${encodeURIComponent(w.subject)}`}
-                >
+                <span className="btn btn-brand btn-idle" aria-disabled="true">
                   {w.action}
-                </a>
+                </span>
               )}
             </div>
           ))}

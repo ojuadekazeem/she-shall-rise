@@ -1,11 +1,10 @@
 export const site = {
   name: "She Shall Rise Foundation",
   tagline: "Rescue Her. Restore Her. Empower Her to Rise.",
-  // TODO: replace with the Foundation's real contact details
-  email: "hello@sheshallrise.org",
+  email: "sheshallrisefoundation@gmail.com",
   /**
    * Link to the "Nominate a Girl" Google Form. Paste the form's share link
-   * between the quotes. While it is empty, the button opens an email instead.
+   * between the quotes. While it is empty, the button does nothing.
    */
   nominateFormUrl: "" as string,
   vision:

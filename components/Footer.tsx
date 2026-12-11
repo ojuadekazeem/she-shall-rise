@@ -25,6 +25,12 @@ export default function Footer() {
         </div>
 
         <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>
+              <a href={`mailto:${site.email}`}>{site.email}</a>
+            </li>
+          </ul>
           <blockquote className="footer-verse">
             &ldquo;{site.scripture.text}&rdquo;
             <cite>{site.scripture.ref}</cite>

@@ -16,7 +16,7 @@ Open http://localhost:3000.
 Nearly all text lives in `lib/content.ts` (vision, mission, values, programs, promise, declaration).
 Colors are set at the top of `app/globals.css`. The logo files are in `public/`.
 
-**Before launch:** replace the placeholder email `hello@sheshallrise.org` in `lib/content.ts`.
+The contact email is set in `lib/content.ts`.
 
 ## Deploy to Vercel
 

@@ -89,8 +89,8 @@ export default function GetInvolved() {
           <p className="eyebrow">Contact Us</p>
           <h2>We would love to hear from you</h2>
           <p>
-            Contact details for giving, partnerships, volunteering, and referring a girl who may be
-            at risk will be shared here soon.
+            For giving, partnerships, volunteering, or to refer a girl who may be at risk, email us
+            at <a href={`mailto:${site.email}`}>{site.email}</a>.
           </p>
           <p className="small-note">
             If a child is in immediate danger, please contact your local emergency services or child
